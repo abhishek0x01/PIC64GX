@@ -1,0 +1,4 @@
+{
+    "terminal.integrated.stickyScroll.enabled": false,
+    "cmake.sourceDirectory": "C:/Microchip/PIC64_hss_inbuilt/app-pic64gx_display/middleware/lvgl"
+}
